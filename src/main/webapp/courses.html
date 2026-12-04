@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>可选课程 · 校园课程</title><link rel="stylesheet" href="./css/style.css"><script src="./js/courses.js" defer></script></head>
+<body><header class="topbar"><div class="brand"><span class="brand-mark">课</span> 校园课程</div><span class="topbar-label">学生课程中心</span></header>
+<main class="courses-layout"><section class="page-heading"><div><p class="eyebrow">EXPLORE COURSES</p><h1>发现你的下一堂课</h1><p class="muted">以下课程仍有剩余名额，刷新即可查看最新情况。</p></div><button id="refresh-button" class="secondary" type="button">刷新课程 ↻</button></section>
+<section class="course-panel" aria-labelledby="list-title"><div class="panel-heading"><h2 id="list-title">可选课程</h2><span id="course-count" class="count">加载中</span></div><p id="message" class="message" role="status" aria-live="polite">正在加载课程…</p>
+<div class="table-scroll"><table id="course-table" hidden><caption class="sr-only">当前有剩余名额的课程列表</caption><thead><tr><th scope="col">课程编号</th><th scope="col">课程名称</th><th scope="col">教师姓名</th><th scope="col">学分</th><th scope="col">课程容量</th><th scope="col">剩余名额</th></tr></thead><tbody id="course-body"></tbody></table></div></section>
+<p class="page-foot">课程按编号排序 · 仅展示有剩余名额的课程</p></main></body></html>

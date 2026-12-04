@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学生登录 · 校园课程</title><link rel="stylesheet" href="./css/style.css"><script src="./js/login.js" defer></script></head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="intro"><div class="brand"><span class="brand-mark">课</span> 校园课程</div><p class="eyebrow">COURSE PORTAL</p><h1>下一堂课，<br>从这里开始。</h1><p class="intro-text">登录学生账号，查看当前开放的课程与剩余名额。</p><div class="intro-foot">探索知识 · 连接未来</div></section>
+    <section class="login-card" aria-labelledby="login-title"><span class="section-number">01 / 学生入口</span><h2 id="login-title">欢迎回来</h2><p class="muted">请输入你的学号和密码。</p>
+      <form id="login-form" novalidate>
+        <label for="studentId">学号</label><input id="studentId" name="studentId" type="text" autocomplete="off" placeholder="请输入学号" required>
+        <label for="password">密码</label><input id="password" name="password" type="password" autocomplete="off" placeholder="请输入密码" required>
+        <button id="login-button" type="submit">登录并查看课程 <span aria-hidden="true">→</span></button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="card-foot">高校选课系统 · 学生端</p>
+    </section>
+  </main>
+</body></html>
