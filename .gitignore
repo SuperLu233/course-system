@@ -1,0 +1,14 @@
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.class
+*.jar
+*.war
+.classpath
+.project
+.settings/
+.env
+*.log
+.DS_Store
+__MACOSX/
